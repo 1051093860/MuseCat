@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: syousetu-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: syousetu
+      POSTGRES_PASSWORD: syousetu_pass
+      POSTGRES_DB: syousetu_test
+    ports:
+      - "5432:5432"
+    volumes:
+      - syousetu_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U syousetu -d syousetu_test"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+volumes:
+  syousetu_pg_data:
