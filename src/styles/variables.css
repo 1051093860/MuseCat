@@ -1,0 +1,19 @@
+:root {
+  --page-bg: #f5f1e8;
+  --topbar-bg: #f7f2e9;
+  --panel-bg: #fbf8f2;
+  --card-bg: #fffdf8;
+  --card-bg-soft: #f9f4ec;
+
+  --text-primary: #4e4336;
+  --text-secondary: #6f6458;
+  --text-muted: #8a7d6d;
+
+  --border: rgba(92, 74, 48, 0.1);
+  --border-soft: rgba(92, 74, 48, 0.08);
+
+  --accent: #7a5af8;
+  --accent-hover: #6947f0;
+  --accent-pressed: #5f3fe6;
+  --accent-text: #ffffff;
+}
