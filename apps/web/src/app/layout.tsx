@@ -5,6 +5,7 @@ import {
 } from "@mantine/core";
 
 import "./globals.css";
+import "@syousetu/narrative-views/styles.css";
 import "@mantine/core/styles.css";
 import "@mantine/notifications/styles.css";
 import "@mantine/dates/styles.css";

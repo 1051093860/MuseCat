@@ -1,7 +1,7 @@
 import type { NextConfig } from 'next';
-import path from 'path';
 
 const nextConfig: NextConfig = {
+  transpilePackages: ['@syousetu/narrative-views'],
   webpack(config) {
     // Polyfill React.useEffectEvent for @mantine/hooks v9 compatibility with React 19 stable.
     // 'react$' (with $) is an EXACT alias — only matches `import 'react'`, not `import 'react/index.js'`,

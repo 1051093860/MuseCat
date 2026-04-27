@@ -65,6 +65,9 @@ importers:
       '@syousetu/narrative-graph':
         specifier: workspace:*
         version: link:../../packages/narrative-graph
+      '@syousetu/narrative-views':
+        specifier: workspace:*
+        version: link:../../packages/narrative-views
       '@tabler/icons-react':
         specifier: ^3.41.1
         version: 3.41.1(react@19.2.5)
@@ -110,6 +113,9 @@ importers:
       pg:
         specifier: ^8.13.1
         version: 8.20.0
+      pinyin-pro:
+        specifier: ^3.26.0
+        version: 3.28.1
       pixi.js:
         specifier: ^8.18.1
         version: 8.18.1
@@ -179,6 +185,21 @@ importers:
       typescript:
         specifier: ^5.7.2
         version: 5.9.3
+
+  packages/narrative-views:
+    dependencies:
+      pinyin-pro:
+        specifier: ^3.26.0
+        version: 3.28.1
+      pixi.js:
+        specifier: ^8.6.6
+        version: 8.18.1
+      react:
+        specifier: '>=19'
+        version: 19.2.5
+      react-dom:
+        specifier: '>=19'
+        version: 19.2.5(react@19.2.5)
 
 packages:
 
@@ -1199,6 +1220,9 @@ packages:
   picomatch@4.0.4:
     resolution: {integrity: sha512-QP88BAKvMam/3NxH6vj2o21R6MjxZUAd6nlwAS/pnGvN9IVLocLHxGYIzFhg6fUQ+5th6P4dv4eW9jX3DSIj7A==}
     engines: {node: '>=12'}
+
+  pinyin-pro@3.28.1:
+    resolution: {integrity: sha512-oqz8ulwRgtUXRi0vbqEfGNly19zpyCxYrjhkk5TibGcgSW6eNwS5woajCXRwqURi8Ehc2yOFTiB4uNoZ+NJOnA==}
 
   pixi.js@8.18.1:
     resolution: {integrity: sha512-6LUPWYgulZhp/w4kam2XHXB0QedISZIqrJbRdHLLQ3csn5a38uzKxAp6B5j6s89QFYaIJbg95kvgTRcbgpO1ow==}
@@ -2541,6 +2565,8 @@ snapshots:
   picocolors@1.1.1: {}
 
   picomatch@4.0.4: {}
+
+  pinyin-pro@3.28.1: {}
 
   pixi.js@8.18.1:
     dependencies:

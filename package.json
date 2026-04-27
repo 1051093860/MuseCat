@@ -12,7 +12,8 @@
     "agents:build": "pnpm --filter @syousetu/agents build",
     "agents:test": "pnpm --filter @syousetu/agents test",
     "graph:build": "pnpm --filter @syousetu/narrative-graph build",
-    "graph:test:db": "pnpm --filter @syousetu/narrative-graph test:db"
+    "graph:test:db": "pnpm --filter @syousetu/narrative-graph test:db",
+    "views:typecheck": "pnpm --filter @syousetu/narrative-views typecheck"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
